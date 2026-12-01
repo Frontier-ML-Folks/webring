@@ -12,12 +12,23 @@ const styles = `
         color: #111;
         font-family: "Courier New", monospace;
 
+		position: relative;
+		isolation: isolate;
+    }
+	body::before {
+		content: "";
+		position: fixed;
+		inset: -16px;
+		z-index: -1;
+		pointer-events: none;
+
 		background-image: url("https://files.catbox.moe/mo7ddu.png");
 		background-size: cover;
 		background-position: center;
 		background-repeat: no-repeat;
-		background-attachment: fixed;
-    }
+
+		filter: blur(10px);
+	}
 
     .page {
         max-width: 1600px;
