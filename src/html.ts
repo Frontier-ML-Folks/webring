@@ -12,12 +12,11 @@ const styles = `
         color: #111;
         font-family: "Courier New", monospace;
 
-        background-color: #eee;
-        background-image: radial-gradient(
-            rgba(0, 0, 0, 0.10) 0.5px,
-            transparent 0.5px
-        );
-        background-size: 4px 4px;
+		background-image: url("https://files.catbox.moe/mo7ddu.png");
+		background-size: cover;
+		background-position: center;
+		background-repeat: no-repeat;
+		background-attachment: fixed;
     }
 
     .page {
