@@ -12,13 +12,23 @@ const styles = `
         color: #111;
         font-family: "Courier New", monospace;
 
-        background-color: #eee;
-        background-image: radial-gradient(
-            rgba(0, 0, 0, 0.10) 0.5px,
-            transparent 0.5px
-        );
-        background-size: 4px 4px;
+		position: relative;
+		isolation: isolate;
     }
+	body::before {
+		content: "";
+		position: fixed;
+		inset: -16px;
+		z-index: -1;
+		pointer-events: none;
+
+		background-image: url("https://files.catbox.moe/mo7ddu.png");
+		background-size: cover;
+		background-position: center;
+		background-repeat: no-repeat;
+
+		filter: blur(10px);
+	}
 
     .page {
         max-width: 1600px;
